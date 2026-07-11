@@ -99,10 +99,10 @@ Done ✅
 
 ## 📞 Contact
 
-Email: your-email@gmail.com
+Email: aaryakothe2@gmail.com
 
 GitHub:
-https://github.com/YOUR_USERNAME
+https://github.com/aarya619/Aarya-portfolio
 
 LinkedIn:
 https://linkedin.com/in/YOUR_USERNAME
